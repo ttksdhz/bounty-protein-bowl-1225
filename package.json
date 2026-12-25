@@ -1,0 +1,1 @@
+{"description":"One Bowl, Five Minutes: Best High-Protein Snack — make.fun bounty entry","license":"MIT","main":"main.ts","name":"one-bowl-five-minutes-protein-snack","private":true,"scripts":{"generate":"node generator.js","start":"node main.ts"},"type":"module","version":"1.0.0"}
